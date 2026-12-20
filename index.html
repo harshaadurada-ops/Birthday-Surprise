@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Samuel!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="birthdayMusic" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <canvas id="fireworks"></canvas>
+
+    <!-- Scene 1: Welcome -->
+    <section id="welcome" class="scene active">
+        <div class="welcome-content">
+            <div class="gift">🎁</div>
+            <p class="small-text">Something magical is waiting...</p>
+            <h1>A Little Surprise</h1>
+            <p>Are you ready for a beautiful celebration?</p>
+            <button id="startButton" class="gold-button">
+                Click for the Surprise ✨
+            </button>
+        </div>
+    </section>
+
+    <!-- Scene 2: Countdown -->
+    <section id="countdown" class="scene">
+        <p class="small-text">Get ready for the celebration!</p>
+        <div id="countNumber">3</div>
+
+        <h1 id="birthdayTitle" class="hidden">
+            HAPPY BIRTHDAY<br>
+            <span>Samuel! 🎂</span>
+        </h1>
+
+        <p id="celebrationText" class="hidden">
+            Let's make this day magical! ✨
+        </p>
+
+        <button id="cakeButton" class="gold-button hidden">
+            Bring on the cake 🎂
+        </button>
+    </section>
+
+    <!-- Scene 3: Cake -->
+    <section id="cakeScene" class="scene">
+        <h1 class="gold-heading">Make a Wish! ✨</h1>
+        <p class="instruction">
+            Take a deep breath and blow out the candles!
+        </p>
+
+        <div class="cake-area">
+            <div class="cake">
+                <div class="candles" id="candles"></div>
+                <div class="cake-top"></div>
+                <div class="cake-middle"></div>
+                <div class="cake-bottom"></div>
+                <div class="cake-plate"></div>
+            </div>
+        </div>
+
+        <p id="candleMessage">
+            Your birthday wish is waiting! 🕯️
+        </p>
+
+        <div class="button-group">
+            <button id="micButton" class="gold-button">
+                🎤 Blow with microphone
+            </button>
+
+            <button id="manualButton" class="gold-button">
+                💨 Blow the candles
+            </button>
+        </div>
+
+        <p class="hint">
+            Allow microphone access to blow naturally, or use the button.
+        </p>
+    </section>
+
+    <!-- Scene 4: Birthday Video -->
+    <section id="videoScene" class="scene">
+        <h1 class="gold-heading">A Special Birthday Song! 🎶</h1>
+        <p>Let's sing together! 🎉</p>
+
+        <div class="video-container">
+            <div id="birthdayVideo"></div>
+        </div>
+
+        <button id="noteButton" class="gold-button">
+            Open your birthday wishes 💌
+        </button>
+    </section>
+
+    <!-- Scene 5: Birthday Wishes -->
+    <section id="noteScene" class="scene">
+        <div class="letter">
+            <div class="letter-decoration">✨ 💛 ✨</div>
+
+            <h1>Happy Birthday Samuel!</h1>
+
+            <p class="letter-text">
+                May your special day be filled with endless happiness,
+                beautiful memories and countless reasons to smile.
+            </p>
+
+            <p class="letter-text">
+                May every new day bring you wonderful opportunities,
+                exciting adventures and everything your heart wishes for.
+            </p>
+
+            <p class="letter-text">
+                Keep smiling, keep shining and never stop dreaming.
+                You deserve all the beautiful things life has to offer!
+            </p>
+
+            <h2>Have an amazing birthday! 🎂</h2>
+
+            <div class="letter-decoration">💛 🌟 💛</div>
+        </div>
+
+        <p class="ending">
+            Made with love and lots of birthday magic ✨
+        </p>
+    </section>
+
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script src="script.js"></script>
+</body>
+</html>
